@@ -1,0 +1,3 @@
+([('PC授权工具',
+   '/Users/leifanglaptop/Desktop/Vendor PC/pc_license_tool/dist/PC授权工具',
+   'EXECUTABLE')],)
